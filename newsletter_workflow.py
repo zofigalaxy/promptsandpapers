@@ -1238,9 +1238,9 @@ def run_daily_digest(force_send=True):
             print(f"  Stored {len(relevant_papers)} papers")
             
             # Check if email should be sent today
-            if not should_send_newsletter_today(subscriber) and not force_send:
-                print(f"  Email not scheduled today")
-                continue
+            #if not should_send_newsletter_today(subscriber) and not force_send:
+            #    print(f"  Email not scheduled today")
+            #    continue
             
             # Get papers to send based on frequency
             if subscriber['frequency'] == 'weekly':
