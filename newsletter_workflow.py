@@ -1201,7 +1201,7 @@ def scrape_categories_for_subscribers(subscribers):
     
     return scraped_papers
 
-def run_daily_digest(force_send=False):
+def run_daily_digest(force_send=True):
     """
     Main newsletter workflow - runs daily via GitHub Actions.
     
