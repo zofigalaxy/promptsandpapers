@@ -2,7 +2,7 @@ name: Send Newsletter to Subscribers
 
 on:
   schedule:
-    - cron: '0 8 * * 1-5'
+    - cron: '17 8 * * 1-5'
   workflow_dispatch:
 
 jobs:
